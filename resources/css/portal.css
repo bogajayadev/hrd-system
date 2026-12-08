@@ -1,0 +1,155 @@
+
+/* =========================================
+   1. GLOBAL CONFIGURATION
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-sans);
+}
+
+
+/* =========================================
+   2. CUSTOM SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+
+/* =========================================
+   3. SIDEBAR NAVIGATION
+========================================= */
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 10px 12px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    color: #475569;
+
+    transition: all 0.2s ease;
+}
+
+.sidebar-link:hover {
+    background-color: #f1f5f9;
+    color: #2563eb;
+}
+
+.sidebar-link.active {
+    background-color: #eff6ff;
+    color: #2563eb;
+}
+
+
+/* =========================================
+   4. SIDEBAR SUBMENU
+========================================= */
+
+.sidebar-submenu {
+    margin-left: 28px;
+    padding-left: 16px;
+    margin-top: 4px;
+
+    border-left: 1px solid #e2e8f0;
+}
+
+.sidebar-sublink {
+    display: block;
+
+    padding: 9px 12px;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+
+    color: #64748b;
+
+    transition: all 0.2s ease;
+}
+
+.sidebar-sublink:hover {
+    background-color: #f1f5f9;
+    color: #2563eb;
+}
+
+.sidebar-sublink.active {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   5. TRANSITIONS
+========================================= */
+
+.transition-default {
+    transition: all 0.2s ease-in-out;
+}
+
+
+/* =========================================
+   6. FORM ELEMENTS
+========================================= */
+
+.form-input {
+    width: 100%;
+
+    padding: 10px 12px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+.form-input:focus {
+    border-color: #3b82f6;
+
+    box-shadow: 0 0 0 3px
+        rgba(59, 130, 246, 0.1);
+}
+
+
+/* =========================================
+   7. RESPONSIVE HELPERS
+========================================= */
+
+@media (max-width: 768px) {
+
+    .sidebar-link {
+        font-size: 13px;
+    }
+
+}
